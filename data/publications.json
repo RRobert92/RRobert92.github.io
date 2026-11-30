@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-23",
+  "updated": "2026-11-30",
   "source": "Semantic Scholar",
   "profile": "https://www.semanticscholar.org/author/15648247",
   "metrics": {
@@ -19,7 +19,7 @@
       "title": "Accurate and fast segmentation of filaments and membranes in micrographs and tomograms with TARDIS",
       "year": 2024,
       "venue": "bioRxiv",
-      "citations": 24,
+      "citations": 25,
       "url": "https://doi.org/10.1101/2024.12.19.629196"
     },
     {
@@ -54,7 +54,7 @@
       "title": "Three-dimensional structure of kinetochore-fibers in human mitotic spindles",
       "year": 2021,
       "venue": "bioRxiv",
-      "citations": 70,
+      "citations": 71,
       "url": "https://doi.org/10.7554/eLife.75459"
     },
     {
@@ -110,7 +110,7 @@
       "title": "Male meiotic spindle features that efficiently segregate paired and lagging chromosomes",
       "year": 2019,
       "venue": "bioRxiv",
-      "citations": 25,
+      "citations": 26,
       "url": "https://doi.org/10.7554/eLife.50988"
     },
     {
@@ -131,7 +131,7 @@
       "title": "Bacterial polyhydroxyalkanoates: Still fabulous?",
       "year": 2016,
       "venue": "Microbiology Research",
-      "citations": 358,
+      "citations": 360,
       "url": "https://doi.org/10.1016/j.micres.2016.07.010"
     }
   ]
